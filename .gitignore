@@ -1,0 +1,18 @@
+# .NET
+backend/SGID.Api/bin/
+backend/SGID.Api/obj/
+backend/SGID.Api/.vs/
+*.user
+appsettings.Development.json
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker
+sgid_data/
+
+# OS
+.DS_Store
+Thumbs.db

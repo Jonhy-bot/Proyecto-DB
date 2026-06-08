@@ -1,0 +1,18 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: sgid-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root1234
+      MYSQL_DATABASE: SGID
+      MYSQL_USER: sgid_user
+      MYSQL_PASSWORD: Sgid2026*
+    ports:
+      - "3306:3306"
+    volumes:
+      - sgid_data:/var/lib/mysql
+    command: --default-authentication-plugin=mysql_native_password
+
+volumes:
+  sgid_data:
